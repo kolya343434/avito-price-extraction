@@ -1,0 +1,17 @@
+# Input data, submissions, trained models, caches, virtual environments
+*.csv
+*.zip
+*.pkl
+*.cbm
+*.safetensors
+*.pt
+*.pth
+*.log
+work/
+avito_work/
+rubert/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+.env
